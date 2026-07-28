@@ -1,0 +1,73 @@
+{
+  "id": "jeux-video-2",
+  "title": "Retro Gaming",
+  "description": "5 icones du jeu video retro, des salles d'arcade aux annees 90.",
+  "rows": 8,
+  "cols": 5,
+  "words": [
+    {
+      "id": "atari",
+      "number": 1,
+      "direction": "vertical",
+      "startRow": 0,
+      "startCol": 1,
+      "length": 5,
+      "solution": "ATARI",
+      "clue": "Pionnier des consoles et bornes d'arcade des annees 70-80",
+      "finalWordLetterIndex": 1,
+      "finalWordPosition": 1
+    },
+    {
+      "id": "tomb",
+      "number": 2,
+      "direction": "horizontal",
+      "startRow": 1,
+      "startCol": 1,
+      "length": 4,
+      "solution": "TOMB",
+      "clue": "Premier mot du titre des aventures de Lara Croft",
+      "finalWordLetterIndex": 2,
+      "finalWordPosition": 4
+    },
+    {
+      "id": "pacman",
+      "number": 3,
+      "direction": "vertical",
+      "startRow": 2,
+      "startCol": 2,
+      "length": 6,
+      "solution": "PACMAN",
+      "clue": "Personnage jaune qui engloutit des pastilles dans un labyrinthe",
+      "finalWordLetterIndex": 1,
+      "finalWordPosition": 3
+    },
+    {
+      "id": "crash",
+      "number": 4,
+      "direction": "horizontal",
+      "startRow": 3,
+      "startCol": 0,
+      "length": 5,
+      "solution": "CRASH",
+      "clue": "Bandicoot orange, mascotte plateforme de Naughty Dog",
+      "finalWordLetterIndex": 3,
+      "finalWordPosition": 0
+    },
+    {
+      "id": "sega",
+      "number": 5,
+      "direction": "vertical",
+      "startRow": 3,
+      "startCol": 3,
+      "length": 4,
+      "solution": "SEGA",
+      "clue": "Editeur/constructeur rival de Nintendo, createur de Sonic",
+      "finalWordLetterIndex": 1,
+      "finalWordPosition": 2
+    }
+  ],
+  "finalWord": {
+    "solution": "STEAM",
+    "length": 5
+  }
+}

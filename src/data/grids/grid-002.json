@@ -1,0 +1,196 @@
+{
+  "id": "grid-002",
+  "title": "Univers du gaming",
+  "theme": "Jeux vidéo",
+  "finalWordClue": "Quelle plateforme de distribution PC est incontournable pour de nombreux joueurs ?",
+  "finalWord": {
+    "answer": "PERSONNAGE",
+    "clue": "Quel mot désigne l'avatar ou le héros incarné par le joueur ?",
+    "letters": [
+      {
+        "position": 0,
+        "letter": "P",
+        "wordId": "w-pixel",
+        "wordLetterIndex": 0
+      },
+      {
+        "position": 1,
+        "letter": "E",
+        "wordId": "w-manette",
+        "wordLetterIndex": 3
+      },
+      {
+        "position": 2,
+        "letter": "R",
+        "wordId": "w-arcade",
+        "wordLetterIndex": 1
+      },
+      {
+        "position": 3,
+        "letter": "S",
+        "wordId": "w-streaming",
+        "wordLetterIndex": 0
+      },
+      {
+        "position": 4,
+        "letter": "O",
+        "wordId": "w-sonic",
+        "wordLetterIndex": 1
+      },
+      {
+        "position": 5,
+        "letter": "N",
+        "wordId": "w-niveau",
+        "wordLetterIndex": 0
+      },
+      {
+        "position": 6,
+        "letter": "N",
+        "wordId": "w-legende",
+        "wordLetterIndex": 4
+      },
+      {
+        "position": 7,
+        "letter": "A",
+        "wordId": "w-avatar",
+        "wordLetterIndex": 0
+      },
+      {
+        "position": 8,
+        "letter": "G",
+        "wordId": "w-gamer",
+        "wordLetterIndex": 0
+      },
+      {
+        "position": 9,
+        "letter": "E",
+        "wordId": "w-ecran",
+        "wordLetterIndex": 0
+      }
+    ]
+  },
+  "rows": 9,
+  "cols": 11,
+  "words": [
+    {
+      "id": "w-streaming",
+      "number": 1,
+      "direction": "vertical",
+      "row": 0,
+      "col": 5,
+      "length": 9,
+      "answer": "STREAMING",
+      "clue": "Diffusion en direct d'une partie sur Twitch ou YouTube",
+      "finalLetterIndex": 0,
+      "finalWordPosition": 3
+    },
+    {
+      "id": "w-sonic",
+      "number": 1,
+      "direction": "horizontal",
+      "row": 0,
+      "col": 5,
+      "length": 5,
+      "answer": "SONIC",
+      "clue": "Hérisson bleu ultra rapide de Sega",
+      "finalLetterIndex": 1,
+      "finalWordPosition": 4
+    },
+    {
+      "id": "w-manette",
+      "number": 2,
+      "direction": "horizontal",
+      "row": 1,
+      "col": 1,
+      "length": 7,
+      "answer": "MANETTE",
+      "clue": "Accessoire tenu à deux mains pour jouer sur console",
+      "finalLetterIndex": 3,
+      "finalWordPosition": 1
+    },
+    {
+      "id": "w-arcade",
+      "number": 3,
+      "direction": "horizontal",
+      "row": 2,
+      "col": 4,
+      "length": 6,
+      "answer": "ARCADE",
+      "clue": "Type de borne que l'on trouvait dans les salles de jeux",
+      "finalLetterIndex": 1,
+      "finalWordPosition": 2
+    },
+    {
+      "id": "w-niveau",
+      "number": 4,
+      "direction": "horizontal",
+      "row": 3,
+      "col": 2,
+      "length": 6,
+      "answer": "NIVEAU",
+      "clue": "Étage à franchir dans un jeu de plateforme",
+      "finalLetterIndex": 0,
+      "finalWordPosition": 5
+    },
+    {
+      "id": "w-avatar",
+      "number": 5,
+      "direction": "horizontal",
+      "row": 4,
+      "col": 5,
+      "length": 6,
+      "answer": "AVATAR",
+      "clue": "Personnage représentant le joueur à l'écran",
+      "finalLetterIndex": 0,
+      "finalWordPosition": 7
+    },
+    {
+      "id": "w-gamer",
+      "number": 6,
+      "direction": "horizontal",
+      "row": 5,
+      "col": 3,
+      "length": 5,
+      "answer": "GAMER",
+      "clue": "Terme anglais pour désigner un joueur passionné",
+      "finalLetterIndex": 0,
+      "finalWordPosition": 8
+    },
+    {
+      "id": "w-pixel",
+      "number": 7,
+      "direction": "horizontal",
+      "row": 6,
+      "col": 4,
+      "length": 5,
+      "answer": "PIXEL",
+      "clue": "Plus petit élément d'une image affichée à l'écran",
+      "finalLetterIndex": 0,
+      "finalWordPosition": 0
+    },
+    {
+      "id": "w-ecran",
+      "number": 8,
+      "direction": "horizontal",
+      "row": 7,
+      "col": 1,
+      "length": 5,
+      "answer": "ECRAN",
+      "clue": "Support d'affichage du jeu, parfois tactile",
+      "finalLetterIndex": 4,
+      "finalWordPosition": 6
+    },
+    {
+      "id": "w-legende",
+      "number": 9,
+      "direction": "horizontal",
+      "row": 8,
+      "col": 3,
+      "length": 7,
+      "answer": "LEGENDE",
+      "clue": "Statut d'un joueur ou d'un héros devenu mythique",
+      "finalLetterIndex": 1,
+      "finalWordPosition": 9
+    }
+  ]
+}

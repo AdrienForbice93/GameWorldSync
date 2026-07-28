@@ -1,0 +1,133 @@
+{
+  "id": "jeux-video-1",
+  "title": "Legendes Vidéoludiques",
+  "description": "10 references cultes du jeu video, des annees 80 aux hits modernes.",
+  "rows": 8,
+  "cols": 12,
+  "words": [
+    {
+      "id": "pikachu",
+      "number": 1,
+      "direction": "vertical",
+      "startRow": 0,
+      "startCol": 8,
+      "length": 7,
+      "solution": "PIKACHU",
+      "clue": "Pokemon electrique jaune, mascotte de la franchise",
+      "finalWordLetterIndex": 4,
+      "finalWordPosition": 0
+    },
+    {
+      "id": "pubg",
+      "number": 1,
+      "direction": "horizontal",
+      "startRow": 0,
+      "startCol": 8,
+      "length": 4,
+      "solution": "PUBG",
+      "clue": "Sigle d'un celebre battle royale militaire",
+      "finalWordLetterIndex": 1,
+      "finalWordPosition": 8
+    },
+    {
+      "id": "sonic",
+      "number": 2,
+      "direction": "vertical",
+      "startRow": 1,
+      "startCol": 4,
+      "length": 5,
+      "solution": "SONIC",
+      "clue": "Herisson bleu ultra-rapide de Sega",
+      "finalWordLetterIndex": 2,
+      "finalWordPosition": 2
+    },
+    {
+      "id": "kratos",
+      "number": 3,
+      "direction": "vertical",
+      "startRow": 2,
+      "startCol": 7,
+      "length": 6,
+      "solution": "KRATOS",
+      "clue": "Ancien dieu de la guerre spartiate, devenu figure nordique",
+      "finalWordLetterIndex": 4,
+      "finalWordPosition": 1
+    },
+    {
+      "id": "zelda",
+      "number": 4,
+      "direction": "vertical",
+      "startRow": 3,
+      "startCol": 0,
+      "length": 5,
+      "solution": "ZELDA",
+      "clue": "Princesse a delivrer, donne aussi son nom a la saga",
+      "finalWordLetterIndex": 2,
+      "finalWordPosition": 6
+    },
+    {
+      "id": "minecraft",
+      "number": 5,
+      "direction": "horizontal",
+      "startRow": 3,
+      "startCol": 2,
+      "length": 9,
+      "solution": "MINECRAFT",
+      "clue": "Jeu de survie/construction en blocs, univers infini a explorer",
+      "finalWordLetterIndex": 8,
+      "finalWordPosition": 3
+    },
+    {
+      "id": "mario",
+      "number": 5,
+      "direction": "vertical",
+      "startRow": 3,
+      "startCol": 2,
+      "length": 5,
+      "solution": "MARIO",
+      "clue": "Plombier moustachu, mascotte de Nintendo",
+      "finalWordLetterIndex": 2,
+      "finalWordPosition": 4
+    },
+    {
+      "id": "lara",
+      "number": 6,
+      "direction": "horizontal",
+      "startRow": 5,
+      "startCol": 0,
+      "length": 4,
+      "solution": "LARA",
+      "clue": "Prenom de l'exploratrice Croft",
+      "finalWordLetterIndex": 2,
+      "finalWordPosition": 9
+    },
+    {
+      "id": "ezio",
+      "number": 7,
+      "direction": "horizontal",
+      "startRow": 6,
+      "startCol": 4,
+      "length": 4,
+      "solution": "EZIO",
+      "clue": "Ancetre lointain de Desmond Miles, assassin italien",
+      "finalWordLetterIndex": 0,
+      "finalWordPosition": 7
+    },
+    {
+      "id": "doom",
+      "number": 8,
+      "direction": "horizontal",
+      "startRow": 7,
+      "startCol": 1,
+      "length": 4,
+      "solution": "DOOM",
+      "clue": "FPS culte d'id Software affronte aux demons",
+      "finalWordLetterIndex": 1,
+      "finalWordPosition": 5
+    }
+  ],
+  "finalWord": {
+    "solution": "CONTROLEUR",
+    "length": 10
+  }
+}

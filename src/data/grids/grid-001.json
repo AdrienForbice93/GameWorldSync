@@ -1,0 +1,196 @@
+{
+  "id": "grid-001",
+  "title": "Jeux vidéo classiques",
+  "theme": "Jeux vidéo",
+  "finalWordClue": "Comment appelle-t-on l'appareil utilisé pour contrôler un jeu vidéo ?",
+  "finalWord": {
+    "answer": "AVENTURIER",
+    "clue": "Comment appelle-t-on un héros de jeu qui explore et part en quête ?",
+    "letters": [
+      {
+        "position": 0,
+        "letter": "A",
+        "wordId": "w-zelda",
+        "wordLetterIndex": 4
+      },
+      {
+        "position": 1,
+        "letter": "V",
+        "wordId": "w-niveau",
+        "wordLetterIndex": 2
+      },
+      {
+        "position": 2,
+        "letter": "E",
+        "wordId": "w-sauvegarde",
+        "wordLetterIndex": 4
+      },
+      {
+        "position": 3,
+        "letter": "N",
+        "wordId": "w-bonus",
+        "wordLetterIndex": 2
+      },
+      {
+        "position": 4,
+        "letter": "T",
+        "wordId": "w-manette",
+        "wordLetterIndex": 4
+      },
+      {
+        "position": 5,
+        "letter": "U",
+        "wordId": "w-aventures",
+        "wordLetterIndex": 5
+      },
+      {
+        "position": 6,
+        "letter": "R",
+        "wordId": "w-mario",
+        "wordLetterIndex": 2
+      },
+      {
+        "position": 7,
+        "letter": "I",
+        "wordId": "w-joystick",
+        "wordLetterIndex": 5
+      },
+      {
+        "position": 8,
+        "letter": "E",
+        "wordId": "w-ecran",
+        "wordLetterIndex": 0
+      },
+      {
+        "position": 9,
+        "letter": "R",
+        "wordId": "w-score",
+        "wordLetterIndex": 3
+      }
+    ]
+  },
+  "rows": 9,
+  "cols": 12,
+  "words": [
+    {
+      "id": "w-mario",
+      "number": 1,
+      "direction": "horizontal",
+      "row": 0,
+      "col": 3,
+      "length": 5,
+      "answer": "MARIO",
+      "clue": "Plombier moustachu de Nintendo",
+      "finalLetterIndex": 2,
+      "finalWordPosition": 6
+    },
+    {
+      "id": "w-aventures",
+      "number": 2,
+      "direction": "vertical",
+      "row": 0,
+      "col": 4,
+      "length": 9,
+      "answer": "AVENTURES",
+      "clue": "Genre de jeu basé sur l'exploration et les quêtes",
+      "finalLetterIndex": 5,
+      "finalWordPosition": 5
+    },
+    {
+      "id": "w-niveau",
+      "number": 3,
+      "direction": "horizontal",
+      "row": 1,
+      "col": 2,
+      "length": 6,
+      "answer": "NIVEAU",
+      "clue": "Étage à franchir dans un jeu de plateforme",
+      "finalLetterIndex": 2,
+      "finalWordPosition": 1
+    },
+    {
+      "id": "w-zelda",
+      "number": 4,
+      "direction": "horizontal",
+      "row": 2,
+      "col": 3,
+      "length": 5,
+      "answer": "ZELDA",
+      "clue": "Princesse qui donne son nom à une célèbre saga Nintendo",
+      "finalLetterIndex": 4,
+      "finalWordPosition": 0
+    },
+    {
+      "id": "w-manette",
+      "number": 5,
+      "direction": "horizontal",
+      "row": 3,
+      "col": 2,
+      "length": 7,
+      "answer": "MANETTE",
+      "clue": "Accessoire tenu à deux mains pour jouer sur console",
+      "finalLetterIndex": 4,
+      "finalWordPosition": 4
+    },
+    {
+      "id": "w-joystick",
+      "number": 6,
+      "direction": "horizontal",
+      "row": 4,
+      "col": 0,
+      "length": 8,
+      "answer": "JOYSTICK",
+      "clue": "Manche de commande utilisé sur les bornes d'arcade",
+      "finalLetterIndex": 5,
+      "finalWordPosition": 7
+    },
+    {
+      "id": "w-sauvegarde",
+      "number": 7,
+      "direction": "horizontal",
+      "row": 5,
+      "col": 2,
+      "length": 10,
+      "answer": "SAUVEGARDE",
+      "clue": "Action de conserver sa progression avant d'éteindre la console",
+      "finalLetterIndex": 4,
+      "finalWordPosition": 2
+    },
+    {
+      "id": "w-score",
+      "number": 8,
+      "direction": "horizontal",
+      "row": 6,
+      "col": 1,
+      "length": 5,
+      "answer": "SCORE",
+      "clue": "Nombre de points affiché en haut de l'écran",
+      "finalLetterIndex": 3,
+      "finalWordPosition": 9
+    },
+    {
+      "id": "w-ecran",
+      "number": 9,
+      "direction": "horizontal",
+      "row": 7,
+      "col": 4,
+      "length": 5,
+      "answer": "ECRAN",
+      "clue": "Support d'affichage du jeu, parfois tactile",
+      "finalLetterIndex": 0,
+      "finalWordPosition": 8
+    },
+    {
+      "id": "w-bonus",
+      "number": 10,
+      "direction": "horizontal",
+      "row": 8,
+      "col": 0,
+      "length": 5,
+      "answer": "BONUS",
+      "clue": "Objet ou point supplémentaire récupéré en cours de partie",
+      "finalLetterIndex": 2,
+      "finalWordPosition": 3
+    }
+  ]
+}
